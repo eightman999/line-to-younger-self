@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "Buy the boring index fund, call your mother back tonight, and never lend your favourite hoodie to a man named Ren."
+TEXT = "Start the thing badly today: future you is not wiser, just older, tireder, and still waiting for a perfect Monday."
 
 
 def main() -> None:
